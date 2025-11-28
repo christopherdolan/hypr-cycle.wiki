@@ -1,4 +1,4 @@
 Welcome to the hypr-cycle wiki!
 
+https://github.com/user-attachments/assets/df5e5d89-56ec-418e-9d30-19ff901f6c6d
 
-[hypr-cycle-demo2.webm](https://github.com/user-attachments/assets/e0654b97-cd9a-4690-b8fa-808e82a6c765)
